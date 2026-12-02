@@ -23,7 +23,7 @@ Source: `gloryboundroblox.wiki` pages above, cross-checked against the Roblox ga
 
 ## Notes on data quality
 
-- The wiki itself is in an index-recovery period after 2026-11-26; this snapshot is meant to be a stable citation point, not a live feed.
+- This is a dated reference snapshot; check the live wiki for the current version.
 - Berserker's weapon is called a "two handed axe" in the official store text and "Greatsword" in player guides; both are recorded.
 - Individual promo-code expiration dates are not published by the developer. Codes are labelled Active as of the snapshot date only.
 
